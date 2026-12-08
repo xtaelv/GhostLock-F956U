@@ -22,7 +22,7 @@ OFFSETS_ENTRY(
     STRUCT_OFFSETS_EXTRACTED
     .waiter_compact = 1, .tracefs_leak = 1, .tracefs_event_id = 106, .tracefs_caller_off = 0xda848, .umh_root = 0, .sync_route = 1, .off_call_usermodehelper_exec_work = 0x000d308c,
     .off_system_unbound_wq = 0x0214ae50, .kimage_text_base = 0xffffffc008000000, .mm_struct_sz = 0x3c0, .page_slab_cache = 0x18, .kernel_phys_load = 0xa8000000, .consumer_core = 2,
-    .pselect_waiter_shift = 2,
+    .pselect_waiter_shift = 1,
     .off_init_task = 0x0215F8C0,
     .off_init_cred = 0x01700010,
     .off_root_task_group = 0x0234CD80,
