@@ -51,7 +51,7 @@ OFFSETS_ENTRY(
     .off_selinux_enforcing = 0x02421468,
     .off_selinux_blob_sizes = 0x016C15B8,
     .off_security_hook_heads = 0x016C0DF8,
-    .off_kcalloc_caches = 0x016C0938,
+    .off_kmalloc_caches = 0x016C0938,
     .off_anon_pipe_buf_ops = 0x011A6B88,
     .off_slide_nfulnl_logger = 0x02152420,
     .off_slide_boot_id = 0x024C35A8,
