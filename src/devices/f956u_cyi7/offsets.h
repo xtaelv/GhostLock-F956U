@@ -21,9 +21,9 @@ OFFSETS_ENTRY(
     "6.1.128-android14-11-31998796-abF956USQU2CYI7",
     STRUCT_OFFSETS_EXTRACTED
     .waiter_compact = 1,
-    .tracefs_leak = 1,
-    .tracefs_event_id = 106,
-    .tracefs_caller_off = 0xda848,
+    .tracefs_leak = 0,
+    .tracefs_event_id = 0,
+    .tracefs_caller_off = 0,
     .umh_root = 1,
     .sync_route = 1,
     .off_call_usermodehelper_exec_work = 0x000d308c,
